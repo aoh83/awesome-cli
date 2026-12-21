@@ -94,6 +94,7 @@ A curated list of modern unix cli tools for daily life
  - [Discordo](https://github.com/ayn2op/discordo): A Discord CLI Client
  - [Zulip-Terminal](https://github.com/zulip/zulip-terminal): A Zulip Terminal Client
  - [Matrix Commander](https://github.com/8go/matrix-commander): A matrix Terminal Client
+ - [ReMynd](https://remyndai.com): Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; stored on your computer by default.
 
 # References
 
